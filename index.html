@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoSpec Pro | Engineering for the Elite</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body class="desktop-only">
+    <canvas id="flame-canvas"></canvas>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">MOTO<span>SPEC</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#models">Motos</a></li>
+                <li><a href="#helmets">Cascos</a></li>
+                <li><a href="#gear">Equipo</a></li>
+                <li><a href="#financing">Finanzas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="snapping-container">
+        <!-- Section 1: Hero -->
+        <section id="home" class="snapping-section reveal">
+            <div class="hero">
+                <div class="hero-content">
+                    <span class="badge">LEGACY MEETS FUTURE</span>
+                    <h1>ENGINEERED <br><span>TO DOMINATE</span></h1>
+                    <p>Más que una motocicleta, es una declaración de poder. Fibra de carbono, aerodinámica activa y el
+                        rugido de la libertad.</p>
+                    <div class="hero-cta">
+                        <button class="btn-primary" onclick="window.location.href='#models'">Catálogo 2026</button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="motorcycle_hero_1769747753306.png" alt="Motorcycle">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Motorcycles FLIP -->
+        <section id="models" class="snapping-section reveal">
+            <h2 class="section-title">ELITE <span>BIKES</span></h2>
+            <div class="flip-grid">
+                <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"
+                            style="background-image: url('https://images.unsplash.com/photo-1558981403-c5f9899a28bc');">
+                            <div class="card-overlay"></div>
+                            <div class="item-info">
+                                <h3>Grand Ultra Pro</h3>
+                                <p>Click para detalles</p>
+                            </div>
+                        </div>
+                        <div class="flip-card-back" id="spec-bike-touring"></div>
+                    </div>
+                </div>
+                <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"
+                            style="background-image: url('https://images.unsplash.com/photo-1558981806-ec527fa84c39');">
+                            <div class="card-overlay"></div>
+                            <div class="item-info">
+                                <h3>Heritage Blue</h3>
+                                <p>Click para detalles</p>
+                            </div>
+                        </div>
+                        <div class="flip-card-back" id="spec-bike-cruiser"></div>
+                    </div>
+                </div>
+                <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"
+                            style="background-image: url('https://images.unsplash.com/photo-1568772585407-9361f9bf3a87');">
+                            <div class="card-overlay"></div>
+                            <div class="item-info">
+                                <h3>Apex Sport X</h3>
+                                <p>Click para detalles</p>
+                            </div>
+                        </div>
+                        <div class="flip-card-back" id="spec-bike-sport"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Helmets ONLY -->
+        <section id="helmets" class="snapping-section reveal">
+            <h2 class="section-title">ELITE <span>HELMETS</span></h2>
+            <div class="flip-grid">
+                <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"
+                            style="background-image: url('https://images.unsplash.com/photo-1599819811279-d5ad9cccf838');">
+                            <div class="card-overlay"></div>
+                            <div class="item-info">
+                                <h3>Aura Carbon X</h3>
+                                <p>Carbono T300</p>
+                            </div>
+                        </div>
+                        <div class="flip-card-back" id="spec-gear-helmet1"></div>
+                    </div>
+                </div>
+                <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"
+                            style="background-image: url('https://images.unsplash.com/photo-1627748135116-0158869f70de');">
+                            <div class="card-overlay"></div>
+                            <div class="item-info">
+                                <h3>Modular Shield</h3>
+                                <p>Versatilidad Pro</p>
+                            </div>
+                        </div>
+                        <div class="flip-card-back" id="spec-gear-helmet2"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Apparel Gear ONLY -->
+        <section id="gear" class="snapping-section reveal">
+            <h2 class="section-title">APPAREL <span>& ARMOR</span></h2>
+            <div class="flip-grid">
+                <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"
+                            style="background-image: url('https://images.unsplash.com/photo-1591637333116-24ba04b38d01');">
+                            <div class="card-overlay"></div>
+                            <div class="item-info">
+                                <h3>Stealth Jacket</h3>
+                                <p>Kevlar & D3O</p>
+                            </div>
+                        </div>
+                        <div class="flip-card-back" id="spec-gear-jacket1"></div>
+                    </div>
+                </div>
+                <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"
+                            style="background-image: url('https://images.unsplash.com/photo-1591637333333-333333333333');">
+                            <div class="card-overlay"></div>
+                            <div class="item-info">
+                                <h3>D3O Armor Set</h3>
+                                <p>Impact Protection</p>
+                            </div>
+                        </div>
+                        <div class="flip-card-back" id="spec-gear-padding1"></div>
+                    </div>
+                </div>
+                <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"
+                            style="background-image: url('https://images.unsplash.com/photo-1614164185128-e4ec99c436d7');">
+                            <div class="card-overlay"></div>
+                            <div class="item-info">
+                                <h3>Torque Boots</h3>
+                                <p>Racing Stability</p>
+                            </div>
+                        </div>
+                        <div class="flip-card-back" id="spec-gear-boots1"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Financing -->
+        <section id="financing" class="snapping-section reveal">
+            <div class="financing-card">
+                <h2>CÁLCULO DE <span>PODER</span></h2>
+                <div class="simulator-controls">
+                    <!-- ... financing inputs ... -->
+                    <div class="input-group">
+                        <label>Precio Moto ($)</label>
+                        <input type="number" id="moto-price" value="450000">
+                    </div>
+                    <div class="input-group">
+                        <label>Enganche (%)</label>
+                        <input type="range" id="down-payment" min="10" max="60" value="25">
+                        <span id="dp-value">25%</span>
+                    </div>
+                    <div class="input-group">
+                        <label>Plazo (Meses)</label>
+                        <select id="loan-term">
+                            <option value="12">12 Meses</option>
+                            <option value="24">24 Meses</option>
+                            <option value="36">36 Meses</option>
+                            <option value="48">48 Meses</option>
+                        </select>
+                    </div>
+                    <div class="result-display">
+                        <h3>Mensualidad:</h3>
+                        <p id="monthly-payment">$18,400</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Support & Protocols -->
+        <section class="error-trigger-section snapping-section reveal">
+            <div class="support-footer-area">
+                <h2 class="section-title">CONTROL <span>SISTEMA</span></h2>
+                <div style="display: flex; gap: 2rem; justify-content: center; margin-top: 3rem;">
+                    <button class="btn-primary" onclick="raiseTicket()">Support Ticket</button>
+                    <button class="btn-secondary" onclick="trigger404()"
+                        style="background: rgba(255,0,0,0.1); border-color: #ff3333;">Simulate 404</button>
+                </div>
+                <div id="ticket-status"
+                    style="margin-top: 3rem; font-family: monospace; color: var(--primary-bright); text-align: center;">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="error-screen" class="error-modal">
+        <div class="error-content">
+            <h1>404</h1>
+            <p>CONEXIÓN PERDIDA CON EL NÚCLEO</p>
+            <button class="btn-primary" onclick="closeError()">Restablecer</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
